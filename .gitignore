@@ -1,0 +1,10 @@
+# Se ignora todo por defecto: solo se sube lo que aparece con "!".
+# Así no se cuelan claves, certificados, la VPN ni las copias de seguridad.
+*
+!.gitignore
+!.gitattributes
+!README.md
+!docker-compose.yml
+!backup_automatico.bat
+!restaurar_backup.bat
+!.env.example
